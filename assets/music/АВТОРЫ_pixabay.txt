@@ -1,0 +1,10 @@
+Музыка с Pixabay (Pixabay Content License — можно использовать в игре бесплатно, указание автора не обязательно, но желательно).
+Добавлено 17.12:
+day3.mp3  — Space — Sub_Clair                     https://pixabay.com/music/ambient-space-627616/
+day6.mp3  — Ambient Soundscapes — AtlasAudio      https://pixabay.com/music/ambient-ambient-soundscapes-511893/
+day8.mp3  — Ambient Landscape — Sub_Clair         https://pixabay.com/music/ambient-ambient-landscape-646415/
+day9.mp3  — Fantasy Ambient — Nikita Kondrashev   https://pixabay.com/music/ambient-fantasy-ambient-586801/
+day10.mp3 — Ethereal — Nikita Kondrashev          https://pixabay.com/music/ambient-ethereal-511852/
+Убраны (ритмичные, лежат в _off): старые day3/day6 — mfcc.
+
+Обновлено 19.12 по папке «MP3 Playlist» (Pixabay): убраны day2, day3, day5, day6, day8, day9, day10. Добавлены под своими именами файлов: AtlasAudio — Cinematic Adventure; mfcc — Space Landscape Ethereal; Tokyorifft — A Song for Harmony, Sakura Dreams, Next Stop Heaven, The Ballet Dancer (день), Mandalas of Bliss, Interstellar, A Journey Through Ecstasy (ночь), Night of the Ninjas, Tales of the Red Lady (тревога).
